@@ -1,6 +1,6 @@
 ## Git Branches
 
-The [master](https://github.com/cvax/modreflexes/tree/master) branch will have the most cutting edge [live changes](https://github.com/cvax/modreflexes/commits/master). This may be buggy and might not even compile. If you want a more stable branch, use one of the version numbered milestone branches.
+The [master](https://github.com/cvax/modPhoenixRage/tree/master) branch will have the most cutting edge [live changes](https://github.com/cvax/modPhoenixRage/commits/master). This may be buggy and might not even compile. If you want a more stable branch, use one of the version numbered milestone branches.
 
 
 
